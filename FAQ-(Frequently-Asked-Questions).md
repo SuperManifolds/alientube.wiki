@@ -8,9 +8,11 @@ Menu → Settings → _(Scroll to the bottom)_ Content Settings → Block third 
   
 Alternatively if you wish to keep this setting enabled you can make an exception by going to the same location and clicking the __Manage Exceptions__ button. Under __Hostname__ enter:
 ``` [*.]reddit.com ```
-We have tried [contacting Google](https://code.google.com/p/chromium/issues/detail?id=329116&thanks=329116&ts=1387252650) about this issue and so far have received no response.
-
 Make sure __Behavior__ is set to __allow__ and click done.
   
+We have tried [contacting Google](https://code.google.com/p/chromium/issues/detail?id=329116&thanks=329116&ts=1387252650) about this issue and so far have received no response.
   
+  
+***
+
 In Apple Safari you need to make sure the __Remember Me__ checkbox on reddit.com is ticked. This is because Safari does not let extensions access session cookies.
