@@ -1,0 +1,14 @@
+###How do i login to vote and comment?###  
+Just login to Reddit the way you usually do on Reddit.com, the extension will borrow your login credentials from your browser cookies. This is why the extension requests your browser permission to reddit.com on installation.  
+
+###I am logged in to Reddit but I still cannot vote or comment###  
+To access your Reddit.com cookies certain conditions must be met to adhere to the privacy restrictions of browsers.  
+In Google Chrome or Chromium make sure third party cookies are enabled by disabling the following setting:    
+Menu → Settings → _(Scroll to the bottom)_ Content Settings → Block third party cookies and site data  
+  
+Alternatively if you wish to keep this setting enabled you can make an exception by going to the same location and clicking the __Manage Exceptions__ button. Under __Hostname__ enter:
+``` [*.]reddit.com ```
+Make sure __Behavior__ is set to __allow__ and click done.
+  
+  
+In Apple Safari you need to make sure the __Remember Me__ checkbox on reddit.com is ticked. This is because Safari does not let extensions access session cookies.
