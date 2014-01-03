@@ -1,3 +1,6 @@
+###Why do you want to access pay.reddit.com?
+For security purposes extensions can only use HTTPS to communicate with other websites and reddit only has HTTPS through the pay.reddit.com subdomain.
+  
 ###How do i login to vote and comment?  
 Just login to Reddit the way you usually do on Reddit.com, the extension will borrow your login credentials from your browser cookies. This is why the extension requests your browser permission to reddit.com on installation.  
 
