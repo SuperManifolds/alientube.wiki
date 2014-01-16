@@ -6,6 +6,14 @@ Most likely you are running some sort of browser extension or setting that is in
   
 Furthermore if you are running "Adblock" you must disable the "Antisocial" feature that turns off social media buttons as this blocks connections to reddit.com
   
+###I click videos in the "Related" section and the comments doesn't load.
+This issue has been resolved in version 0.9.6 so make sure you have updated.
+The solution does unfortunately not work for Firefox because of the way extensions interact with the webpages.  
+Please follow these steps:  
+1. Enter ```about:config``` in the Firefox address bar.  
+2. Find the entry called ```browser.history.allowPushState```  
+3. Double click it to disable it.  
+  
 ###How do i login to vote and comment?  
 Just login to Reddit the way you usually do on Reddit.com, the extension will borrow your login credentials from your browser cookies. This is why the extension requests your browser permission to reddit.com on installation.  
 
