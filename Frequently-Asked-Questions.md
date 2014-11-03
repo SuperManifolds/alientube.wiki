@@ -1,7 +1,4 @@
-###Why do you want to access pay.reddit.com?
-For security purposes extensions can only use HTTPS to communicate with other websites and reddit only has HTTPS through the pay.reddit.com subdomain.
-
-###Why am I getting "SyntaxError: Unexpected end of input" ?
+###AlienTube is just loading forever and nothing is happening?
 Most likely you are running some sort of browser extension or setting that is interrupting the requests to reddit.com. For example extensions like "Disconnect" that try to prevent cross site communication. You will have to whitelist youtube.com from these extensions or disable them for it to work.  
   
 ###How do i login to vote and comment?  
