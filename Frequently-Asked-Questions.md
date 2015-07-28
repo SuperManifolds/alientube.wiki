@@ -1,7 +1,7 @@
 ###AlienTube is just loading forever and nothing is happening?
 Most likely you are running some sort of browser extension or setting that is interrupting the requests to reddit.com. For example extensions like "Disconnect" that try to prevent cross site communication. You will have to whitelist youtube.com from these extensions or disable them for it to work.  
   
-###How do i login to vote and comment?  
+###How do I login to vote and comment?  
 Just login to Reddit the way you usually do on Reddit.com, the extension will borrow your login credentials from your browser cookies. This is why the extension requests your browser permission to reddit.com on installation.  
 
 ###I am logged in to Reddit but I still cannot vote or comment  
